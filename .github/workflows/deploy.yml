@@ -2,9 +2,12 @@ name: CI/CD - Test & Deploy
 
 on:
   push:
-    branches: [ "main", "prod" ]
+    branches:
+      - main
+      - prod
   pull_request:
-    branches: [ "prod" ]
+    branches:
+      - prod
 
 jobs:
   test:
@@ -14,7 +17,7 @@ jobs:
         working-directory: backend
 
     steps:
-      - name: Checkout
+      - name: Checkout code
         uses: actions/checkout@v4
 
       - name: Set up Python
