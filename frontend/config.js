@@ -4,5 +4,5 @@
  */
 /** Test */
 const CONFIG = {
-    API_URL: "https://YOUR-APP-NAME.onrender.com",   // ← change this
+    API_URL: "https://fraud-detection-qyk2.onrender.com",
 };
